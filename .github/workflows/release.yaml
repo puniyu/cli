@@ -35,7 +35,7 @@ jobs:
 
       - name: 运行 release-please-action
         id: release-please
-        uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5.0.0
+        uses: googleapis/release-please-action@21a2b05a5faf3c5fea4996318c611f7d506ce848 # v5.0.1
         with:
           token: ${{ steps.app-token.outputs.token }}
           config-file: .release-please-config.json
@@ -67,7 +67,7 @@ jobs:
           repository: ${{ github.event.pull_request.head.repo.full_name || github.repository }}
 
       - name: 设置 rust
-        uses: puniyu/setup-rust@dd939827114c0f5b5ef7b910f3cebfcce99c3097 # main
+        uses: puniyu/setup-rust@d180a657fb3255a5fce6664b955229868fabc0e8 # main
         with:
           save-cache: true
           prefix-key: ${{ env.APP_NAME }}
