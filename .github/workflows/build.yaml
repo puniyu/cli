@@ -23,7 +23,7 @@ jobs:
           submodules: 'recursive'
 
       - name: 设置 rust
-        uses: puniyu/setup-rust@d180a657fb3255a5fce6664b955229868fabc0e8 # main
+        uses: puniyu/setup-rust@476842084c50452fba0cae8763c824a9fdef042a # main
         with:
           save-cache: true
           target: ${{ matrix.platform.target }}
@@ -62,7 +62,7 @@ jobs:
           submodules: 'recursive'
 
       - name: 设置 rust
-        uses: puniyu/setup-rust@d180a657fb3255a5fce6664b955229868fabc0e8 # main
+        uses: puniyu/setup-rust@476842084c50452fba0cae8763c824a9fdef042a # main
         with:
           save-cache: true
           target: ${{ matrix.platform.target }}
@@ -102,7 +102,7 @@ jobs:
           submodules: 'recursive'
 
       - name: 设置 rust
-        uses: puniyu/setup-rust@d180a657fb3255a5fce6664b955229868fabc0e8 # main
+        uses: puniyu/setup-rust@476842084c50452fba0cae8763c824a9fdef042a # main
         with:
           save-cache: true
           target: ${{ matrix.platform.target }}
