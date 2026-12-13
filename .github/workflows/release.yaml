@@ -67,7 +67,7 @@ jobs:
           repository: ${{ github.event.pull_request.head.repo.full_name || github.repository }}
 
       - name: 设置 rust
-        uses: puniyu/setup-rust@a5f3118361e78d7a21ab26f2e22529945437e617 # main
+        uses: puniyu/setup-rust@7ac18045ee46bf47d30c0e1cd14eb521460e9830 # main
         with:
           save-cache: true
           prefix-key: ${{ env.APP_NAME }}
@@ -86,7 +86,7 @@ jobs:
           skip_unpack: true
 
       - name: 上传Release
-        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
+        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3.0.6
         with:
           token: ${{ steps.app-token.outputs.token }}
           files: |
@@ -136,7 +136,7 @@ jobs:
           NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
 
       - name: 上传Release
-        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
+        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3.0.6
         with:
           token: ${{ steps.app-token.outputs.token }}
           files: |
