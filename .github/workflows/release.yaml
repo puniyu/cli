@@ -67,7 +67,7 @@ jobs:
           repository: ${{ github.event.pull_request.head.repo.full_name || github.repository }}
 
       - name: 设置 rust
-        uses: puniyu/setup-rust@6548fcafc4df2b9b4461d0698b2f496d495e555d # main
+        uses: puniyu/setup-rust@bb5e14c1ef1e5ef53f40b181377a60fe8d4349e6 # main
         with:
           save-cache: true
           prefix-key: ${{ env.APP_NAME }}
