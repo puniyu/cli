@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.2.4](https://github.com/puniyu/cli/compare/node-v0.2.3...node-v0.2.4) (2026-12-26)
+
+
+### 🔧 其他更新
+
+* **deps:** update dependency @napi-rs/cli to v3.10.12 ([#234](https://github.com/puniyu/cli/issues/234)) ([a685342](https://github.com/puniyu/cli/commit/a6853427a3554d9b1ea99009235d5011082fcf2d))
+* **deps:** update dependency @napi-rs/cli to v3.10.9 ([#228](https://github.com/puniyu/cli/issues/228)) ([08091d5](https://github.com/puniyu/cli/commit/08091d502e81777e8307405dcdee383a46f32fd4))
+* **deps:** update dependency @napi-rs/cli to v3.11.0 ([#240](https://github.com/puniyu/cli/issues/240)) ([9db08a2](https://github.com/puniyu/cli/commit/9db08a22b0cec0256accc5e7475580ea938031b4))
+* **deps:** update dependency @napi-rs/cli to v3.11.1 ([#241](https://github.com/puniyu/cli/issues/241)) ([24dd23a](https://github.com/puniyu/cli/commit/24dd23ad56dee1784b20820b0286c93653df23ff))
+* **deps:** update dependency @napi-rs/cli to v3.12.0 ([#252](https://github.com/puniyu/cli/issues/252)) ([1336f98](https://github.com/puniyu/cli/commit/1336f9840429f696550497a5a3d5027843e45bcf))
+* **deps:** update dependency @napi-rs/cli to v3.13.0 ([#266](https://github.com/puniyu/cli/issues/266)) ([2667063](https://github.com/puniyu/cli/commit/26670630b2571cbb20dd4524dd877f5111e5ba15))
+
 ## [0.2.3](https://github.com/puniyu/cli/compare/node-v0.2.2...node-v0.2.3) (2025-11-29)
 
 
